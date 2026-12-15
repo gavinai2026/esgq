@@ -1,0 +1,34 @@
+name: Bug report
+description: Something esgq did that it should not have done
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you ran, what you expected, and what you got. Do not paste API keys or real customer data.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce
+      description: A small questionnaire and evidence snippet is more useful than a full customer file. Mark any invented text as fictional.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: esgq version
+      description: Output of `esgq --version`
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: python
+    attributes:
+      label: Python version
+      placeholder: "3.12"
+    validations:
+      required: true
