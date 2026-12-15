@@ -1,0 +1,23 @@
+Title: Northline customer sustainability survey
+Framework: custom
+
+# Climate
+
+Q1. What were gross Scope 1 greenhouse gas emissions in 2024?
+Type: number
+Unit: tCO2e
+Guidance: Use the inventory figure. Do not include offsets.
+
+Q2. What share of purchased electricity came from renewable sources in 2024?
+Type: percent
+
+# Product
+
+Q3. What share of product revenue came from reusable packaging in 2024?
+Type: percent
+Guidance: Reusable means the company takes the packaging back and uses it again.
+
+# People
+
+Q4. Has a living wage assessment been completed?
+Type: yes_no

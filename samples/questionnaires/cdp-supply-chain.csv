@@ -1,0 +1,12 @@
+id,section,question,guidance,answer_type,unit,choices,required,framework,topic
+C0.1,Introduction,Which calendar year does this greenhouse gas inventory cover?,Use the year written in the inventory.,text,,,yes,CDP-style,general
+C6.1,Emissions,"What were gross Scope 1 greenhouse gas emissions for the reporting year, in metric tons of CO2 equivalent?",Do not include offsets. Do not calculate a new figure.,number,tCO2e,,yes,CDP-style,climate
+C6.3,Emissions,"What were gross Scope 2 greenhouse gas emissions for the reporting year using the market-based method, in metric tons of CO2 equivalent?",Use the market-based figure only.,number,tCO2e,,yes,CDP-style,climate
+C6.4,Emissions,"What were gross Scope 2 greenhouse gas emissions for the reporting year using the location-based method, in metric tons of CO2 equivalent?",Use the location-based figure only.,number,tCO2e,,yes,CDP-style,climate
+C6.5,Emissions,Which Scope 3 categories are included in the reported total and what is that total?,Name only categories the inventory says were calculated.,text,,,yes,CDP-style,climate
+C6.9,Emissions,What is the sum of gross Scope 1 and market-based Scope 2 emissions?,Answer only if that sum is written in the evidence. Do not calculate it.,number,tCO2e,,yes,CDP-style,climate
+C4.1,Targets,Has the company set an emissions reduction target? If so state the target and baseline.,Quote the target as written.,text,,,yes,CDP-style,climate
+C4.2,Targets,Is that emissions reduction target validated by the Science Based Targets initiative?,Answer yes only when validation is stated.,yes_no,,,yes,CDP-style,climate
+C8.2,Policy,Does the company have a written environmental policy approved by management?,,,yes_no,,,yes,CDP-style,policy
+C12.1,Governance,Describe board oversight of climate-related matters.,,,,text,,,yes,CDP-style,governance
+C15.1,Biodiversity,Has a biodiversity impact assessment been completed for operating sites?,,,yes_no,,,yes,CDP-style,biodiversity
